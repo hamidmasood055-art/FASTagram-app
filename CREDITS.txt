@@ -1,0 +1,13 @@
+FASTagram asset credits - one line per asset: file | author or tool | licence
+src/icon.ico | raylib-quickstart template (raylib logo) | zlib - to be replaced by our own app mark
+resources/images/art/cafe.png | drawn in code by the FASTagram team (devtools/make_sample_art.cpp, raylib image functions) | CC0
+resources/images/art/campus_sunset.png | drawn in code by the FASTagram team (devtools/make_sample_art.cpp, raylib image functions) | CC0
+resources/images/art/library.png | drawn in code by the FASTagram team (devtools/make_sample_art.cpp, raylib image functions) | CC0
+resources/images/art/notice_board.png | drawn in code by the FASTagram team (devtools/make_sample_art.cpp, raylib image functions) | CC0
+resources/images/art/robotics.png | drawn in code by the FASTagram team (devtools/make_sample_art.cpp, raylib image functions) | CC0
+resources/images/art/sports_day.png | drawn in code by the FASTagram team (devtools/make_sample_art.cpp, raylib image functions) | CC0
+resources/fonts/NotoNastaliqUrdu-Regular.ttf | The Noto Project Authors (github.com/notofonts/nastaliq), version 4.000 | SIL Open Font License 1.1 (resources/fonts/OFL.txt)
+resources/emoji/twemoji_32.png | Twemoji, Copyright Twitter, Inc and other contributors; sheet from github.com/iamcal/emoji-data 16.0.0 | CC-BY 4.0 (creativecommons.org/licenses/by/4.0)
+resources/emoji/emoji.txt | made by our devtools script from emoji-data 16.0.0 (emoji.json) | MIT
+resources/videos/art/campus_sunset.mpg | our own campus_sunset.png, animated (slow zoom) and converted with ffmpeg | CC0
+resources/videos/art/sports_day.mpg | our own sports_day.png, animated (slow pan) and converted with ffmpeg | CC0

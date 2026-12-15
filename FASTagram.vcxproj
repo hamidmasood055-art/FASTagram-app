@@ -1,0 +1,794 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|ARM64">
+      <Configuration>Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|ARM64">
+      <Configuration>Release</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3B3B0389-A7A5-B7FF-F0E3-68A55C8D9554}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>FASTagram</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WindowsSDKDesktopARM64Support>true</WindowsSDKDesktopARM64Support>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <WindowsSDKDesktopARM64Support>true</WindowsSDKDesktopARM64Support>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\x64\Debug\FASTagram\</IntDir>
+    <TargetName>FASTagram</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\x86\Debug\FASTagram\</IntDir>
+    <TargetName>FASTagram</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\ARM64\Debug\FASTagram\</IntDir>
+    <TargetName>FASTagram</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\x64\Release\FASTagram\</IntDir>
+    <TargetName>FASTagram</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\x86\Release\FASTagram\</IntDir>
+    <TargetName>FASTagram</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\ARM64\Release\FASTagram\</IntDir>
+    <TargetName>FASTagram</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>DEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_WINSOCK_DEPRECATED_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WIN32;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>libs;src;include;build\external\raylib-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>raylib.lib;winmm.lib;gdi32.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>bin\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="libs\kb_text_shape\kb_text_shape.h" />
+    <ClInclude Include="libs\monocypher\monocypher.h" />
+    <ClInclude Include="libs\pl_mpeg\pl_mpeg.h" />
+    <ClInclude Include="src\app\Application.h" />
+    <ClInclude Include="src\core\Action.h" />
+    <ClInclude Include="src\core\AppException.h" />
+    <ClInclude Include="src\core\BinaryIO.h" />
+    <ClInclude Include="src\core\Clock.h" />
+    <ClInclude Include="src\core\ClockListener.h" />
+    <ClInclude Include="src\core\Config.h" />
+    <ClInclude Include="src\core\ContentOpener.h" />
+    <ClInclude Include="src\core\DrawContext.h" />
+    <ClInclude Include="src\core\EmojiPiece.h" />
+    <ClInclude Include="src\core\EmojiSheet.h" />
+    <ClInclude Include="src\core\Event.h" />
+    <ClInclude Include="src\core\EventBus.h" />
+    <ClInclude Include="src\core\EventListener.h" />
+    <ClInclude Include="src\core\FileException.h" />
+    <ClInclude Include="src\core\Icons.h" />
+    <ClInclude Include="src\core\IdList.h" />
+    <ClInclude Include="src\core\NameSource.h" />
+    <ClInclude Include="src\core\Navigator.h" />
+    <ClInclude Include="src\core\PasswordHasher.h" />
+    <ClInclude Include="src\core\Picture.h" />
+    <ClInclude Include="src\core\PostLookup.h" />
+    <ClInclude Include="src\core\QuietHours.h" />
+    <ClInclude Include="src\core\Record.h" />
+    <ClInclude Include="src\core\RecordFactory.h" />
+    <ClInclude Include="src\core\RecordSink.h" />
+    <ClInclude Include="src\core\RollNumber.h" />
+    <ClInclude Include="src\core\SearchText.h" />
+    <ClInclude Include="src\core\Serializable.h" />
+    <ClInclude Include="src\core\Session.h" />
+    <ClInclude Include="src\core\ShapedGlyph.h" />
+    <ClInclude Include="src\core\SpacePiece.h" />
+    <ClInclude Include="src\core\TagIndex.h" />
+    <ClInclude Include="src\core\TextLayout.h" />
+    <ClInclude Include="src\core\TextParser.h" />
+    <ClInclude Include="src\core\TextPiece.h" />
+    <ClInclude Include="src\core\TextToken.h" />
+    <ClInclude Include="src\core\TextureSource.h" />
+    <ClInclude Include="src\core\Theme.h" />
+    <ClInclude Include="src\core\Time.h" />
+    <ClInclude Include="src\core\Timer.h" />
+    <ClInclude Include="src\core\UrduFont.h" />
+    <ClInclude Include="src\core\UrduPiece.h" />
+    <ClInclude Include="src\core\ValidationException.h" />
+    <ClInclude Include="src\core\VideoDecoder.h" />
+    <ClInclude Include="src\core\WordPiece.h" />
+    <ClInclude Include="src\models\Account.h" />
+    <ClInclude Include="src\models\AdminAccount.h" />
+    <ClInclude Include="src\models\Badge.h" />
+    <ClInclude Include="src\models\BadgeStats.h" />
+    <ClInclude Include="src\models\BotAccount.h" />
+    <ClInclude Include="src\models\CarouselPost.h" />
+    <ClInclude Include="src\models\Chat.h" />
+    <ClInclude Include="src\models\Collection.h" />
+    <ClInclude Include="src\models\Comment.h" />
+    <ClInclude Include="src\models\CommentNotification.h" />
+    <ClInclude Include="src\models\DeliveredState.h" />
+    <ClInclude Include="src\models\DeliveryState.h" />
+    <ClInclude Include="src\models\EventPost.h" />
+    <ClInclude Include="src\models\FacultyAccount.h" />
+    <ClInclude Include="src\models\FirstPostBadge.h" />
+    <ClInclude Include="src\models\FollowLink.h" />
+    <ClInclude Include="src\models\FollowNotification.h" />
+    <ClInclude Include="src\models\FollowRequest.h" />
+    <ClInclude Include="src\models\FollowRequestNotification.h" />
+    <ClInclude Include="src\models\Group.h" />
+    <ClInclude Include="src\models\GroupRole.h" />
+    <ClInclude Include="src\models\Highlight.h" />
+    <ClInclude Include="src\models\LikeNotification.h" />
+    <ClInclude Include="src\models\Likeable.h" />
+    <ClInclude Include="src\models\LostFoundPost.h" />
+    <ClInclude Include="src\models\MemberRole.h" />
+    <ClInclude Include="src\models\Message.h" />
+    <ClInclude Include="src\models\ModeratorRole.h" />
+    <ClInclude Include="src\models\NoticeNotification.h" />
+    <ClInclude Include="src\models\NoticePost.h" />
+    <ClInclude Include="src\models\Notification.h" />
+    <ClInclude Include="src\models\OutsiderRole.h" />
+    <ClInclude Include="src\models\OwnerRole.h" />
+    <ClInclude Include="src\models\PhotoMessage.h" />
+    <ClInclude Include="src\models\PhotoPost.h" />
+    <ClInclude Include="src\models\PollPost.h" />
+    <ClInclude Include="src\models\PopularBadge.h" />
+    <ClInclude Include="src\models\Post.h" />
+    <ClInclude Include="src\models\PostDraft.h" />
+    <ClInclude Include="src\models\Report.h" />
+    <ClInclude Include="src\models\SeenState.h" />
+    <ClInclude Include="src\models\SentState.h" />
+    <ClInclude Include="src\models\ShareNotification.h" />
+    <ClInclude Include="src\models\SharedPostMessage.h" />
+    <ClInclude Include="src\models\SocialBadge.h" />
+    <ClInclude Include="src\models\SocietyAccount.h" />
+    <ClInclude Include="src\models\SocietyMembers.h" />
+    <ClInclude Include="src\models\Story.h" />
+    <ClInclude Include="src\models\StoryReplyMessage.h" />
+    <ClInclude Include="src\models\StoryReplyNotification.h" />
+    <ClInclude Include="src\models\StreakBadge.h" />
+    <ClInclude Include="src\models\StudentAccount.h" />
+    <ClInclude Include="src\models\StudyGroup.h" />
+    <ClInclude Include="src\models\TextMessage.h" />
+    <ClInclude Include="src\models\TextPost.h" />
+    <ClInclude Include="src\models\VideoPost.h" />
+    <ClInclude Include="src\services\AccountFactory.h" />
+    <ClInclude Include="src\services\ActivityLogger.h" />
+    <ClInclude Include="src\services\BadgeService.h" />
+    <ClInclude Include="src\services\BlurFilter.h" />
+    <ClInclude Include="src\services\BrightnessFilter.h" />
+    <ClInclude Include="src\services\ChatManager.h" />
+    <ClInclude Include="src\services\CommentFactory.h" />
+    <ClInclude Include="src\services\ContrastFilter.h" />
+    <ClInclude Include="src\services\Feed.h" />
+    <ClInclude Include="src\services\FeedOrder.h" />
+    <ClInclude Include="src\services\FileManager.h" />
+    <ClInclude Include="src\services\Filter.h" />
+    <ClInclude Include="src\services\FollowFactory.h" />
+    <ClInclude Include="src\services\FollowingOnly.h" />
+    <ClInclude Include="src\services\GrayscaleFilter.h" />
+    <ClInclude Include="src\services\GroupFactory.h" />
+    <ClInclude Include="src\services\GroupManager.h" />
+    <ClInclude Include="src\services\ImageEditor.h" />
+    <ClInclude Include="src\services\ImageStore.h" />
+    <ClInclude Include="src\services\MessageFactory.h" />
+    <ClInclude Include="src\services\MostLiked.h" />
+    <ClInclude Include="src\services\NewestFirst.h" />
+    <ClInclude Include="src\services\NotificationFactory.h" />
+    <ClInclude Include="src\services\NotificationManager.h" />
+    <ClInclude Include="src\services\PendingReply.h" />
+    <ClInclude Include="src\services\PostFactory.h" />
+    <ClInclude Include="src\services\PostManager.h" />
+    <ClInclude Include="src\services\Profile.h" />
+    <ClInclude Include="src\services\ReportManager.h" />
+    <ClInclude Include="src\services\SearchEngine.h" />
+    <ClInclude Include="src\services\SearchHistory.h" />
+    <ClInclude Include="src\services\StoryFactory.h" />
+    <ClInclude Include="src\services\StoryManager.h" />
+    <ClInclude Include="src\services\UndoManager.h" />
+    <ClInclude Include="src\services\UserManager.h" />
+    <ClInclude Include="src\services\VideoPlayer.h" />
+    <ClInclude Include="src\ui\screens\AppContext.h" />
+    <ClInclude Include="src\ui\screens\BackAction.h" />
+    <ClInclude Include="src\ui\screens\BlockAction.h" />
+    <ClInclude Include="src\ui\screens\CampusScreen.h" />
+    <ClInclude Include="src\ui\screens\ChangePasswordScreen.h" />
+    <ClInclude Include="src\ui\screens\ChatListScreen.h" />
+    <ClInclude Include="src\ui\screens\ChatScreen.h" />
+    <ClInclude Include="src\ui\screens\ClearNotificationsAction.h" />
+    <ClInclude Include="src\ui\screens\ConfirmDeletePostAction.h" />
+    <ClInclude Include="src\ui\screens\DailyDigest.h" />
+    <ClInclude Include="src\ui\screens\DeleteAccountAction.h" />
+    <ClInclude Include="src\ui\screens\DeleteCommentAction.h" />
+    <ClInclude Include="src\ui\screens\DeletePostAction.h" />
+    <ClInclude Include="src\ui\screens\EditCaptionAction.h" />
+    <ClInclude Include="src\ui\screens\EditCaptionScreen.h" />
+    <ClInclude Include="src\ui\screens\EditProfileScreen.h" />
+    <ClInclude Include="src\ui\screens\ExploreScreen.h" />
+    <ClInclude Include="src\ui\screens\FullscreenAction.h" />
+    <ClInclude Include="src\ui\screens\HighlightScreen.h" />
+    <ClInclude Include="src\ui\screens\HomeScreen.h" />
+    <ClInclude Include="src\ui\screens\LayoutOverlayAction.h" />
+    <ClInclude Include="src\ui\screens\LogOutAction.h" />
+    <ClInclude Include="src\ui\screens\LoginScreen.h" />
+    <ClInclude Include="src\ui\screens\NewPostScreen.h" />
+    <ClInclude Include="src\ui\screens\NewStoryScreen.h" />
+    <ClInclude Include="src\ui\screens\NotificationScreen.h" />
+    <ClInclude Include="src\ui\screens\OpenPostAction.h" />
+    <ClInclude Include="src\ui\screens\OpenTabAction.h" />
+    <ClInclude Include="src\ui\screens\OpenWebLinkAction.h" />
+    <ClInclude Include="src\ui\screens\PeopleListScreen.h" />
+    <ClInclude Include="src\ui\screens\PostDetailScreen.h" />
+    <ClInclude Include="src\ui\screens\PostMenu.h" />
+    <ClInclude Include="src\ui\screens\ProfileScreen.h" />
+    <ClInclude Include="src\ui\screens\ReactAction.h" />
+    <ClInclude Include="src\ui\screens\ReportPostAction.h" />
+    <ClInclude Include="src\ui\screens\ReportScreen.h" />
+    <ClInclude Include="src\ui\screens\ReportsScreen.h" />
+    <ClInclude Include="src\ui\screens\RestoreBackupAction.h" />
+    <ClInclude Include="src\ui\screens\SaveToCollectionScreen.h" />
+    <ClInclude Include="src\ui\screens\Screen.h" />
+    <ClInclude Include="src\ui\screens\ScreenManager.h" />
+    <ClInclude Include="src\ui\screens\SettingsScreen.h" />
+    <ClInclude Include="src\ui\screens\ShareScreen.h" />
+    <ClInclude Include="src\ui\screens\Shortcut.h" />
+    <ClInclude Include="src\ui\screens\SignUpScreen.h" />
+    <ClInclude Include="src\ui\screens\SocietyScreen.h" />
+    <ClInclude Include="src\ui\screens\StoryScreen.h" />
+    <ClInclude Include="src\ui\screens\StudyGroupScreen.h" />
+    <ClInclude Include="src\ui\screens\StudyGroupsScreen.h" />
+    <ClInclude Include="src\ui\screens\SwitchAccountScreen.h" />
+    <ClInclude Include="src\ui\screens\TagScreen.h" />
+    <ClInclude Include="src\ui\screens\UnsendMessageAction.h" />
+    <ClInclude Include="src\ui\screens\UsageReminder.h" />
+    <ClInclude Include="src\ui\widgets\AppMark.h" />
+    <ClInclude Include="src\ui\widgets\Avatar.h" />
+    <ClInclude Include="src\ui\widgets\BottomBar.h" />
+    <ClInclude Include="src\ui\widgets\Button.h" />
+    <ClInclude Include="src\ui\widgets\ChatList.h" />
+    <ClInclude Include="src\ui\widgets\CommentList.h" />
+    <ClInclude Include="src\ui\widgets\ContextMenu.h" />
+    <ClInclude Include="src\ui\widgets\DoubleClick.h" />
+    <ClInclude Include="src\ui\widgets\FeedView.h" />
+    <ClInclude Include="src\ui\widgets\GroupList.h" />
+    <ClInclude Include="src\ui\widgets\IconButton.h" />
+    <ClInclude Include="src\ui\widgets\ImageGrid.h" />
+    <ClInclude Include="src\ui\widgets\Label.h" />
+    <ClInclude Include="src\ui\widgets\MessageList.h" />
+    <ClInclude Include="src\ui\widgets\Modal.h" />
+    <ClInclude Include="src\ui\widgets\NotificationList.h" />
+    <ClInclude Include="src\ui\widgets\PeopleList.h" />
+    <ClInclude Include="src\ui\widgets\PostActions.h" />
+    <ClInclude Include="src\ui\widgets\ScrollView.h" />
+    <ClInclude Include="src\ui\widgets\Slider.h" />
+    <ClInclude Include="src\ui\widgets\StoryRow.h" />
+    <ClInclude Include="src\ui\widgets\TextBox.h" />
+    <ClInclude Include="src\ui\widgets\Toast.h" />
+    <ClInclude Include="src\ui\widgets\Toggle.h" />
+    <ClInclude Include="src\ui\widgets\TopBar.h" />
+    <ClInclude Include="src\ui\widgets\UndoBar.h" />
+    <ClInclude Include="src\ui\widgets\Widget.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="libs\kb_text_shape\kb_text_shape.c">
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="libs\monocypher\monocypher.c">
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="libs\pl_mpeg\pl_mpeg.c">
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="libs\stb_truetype\stb_truetype.c">
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="src\app\Application.cpp" />
+    <ClCompile Include="src\app\main.cpp" />
+    <ClCompile Include="src\core\Action.cpp" />
+    <ClCompile Include="src\core\AppException.cpp" />
+    <ClCompile Include="src\core\BinaryIO.cpp" />
+    <ClCompile Include="src\core\Clock.cpp" />
+    <ClCompile Include="src\core\ClockListener.cpp" />
+    <ClCompile Include="src\core\Config.cpp" />
+    <ClCompile Include="src\core\ContentOpener.cpp" />
+    <ClCompile Include="src\core\DrawContext.cpp" />
+    <ClCompile Include="src\core\EmojiPiece.cpp" />
+    <ClCompile Include="src\core\EmojiSheet.cpp" />
+    <ClCompile Include="src\core\Event.cpp" />
+    <ClCompile Include="src\core\EventBus.cpp" />
+    <ClCompile Include="src\core\EventListener.cpp" />
+    <ClCompile Include="src\core\FileException.cpp" />
+    <ClCompile Include="src\core\Icons.cpp" />
+    <ClCompile Include="src\core\IdList.cpp" />
+    <ClCompile Include="src\core\NameSource.cpp" />
+    <ClCompile Include="src\core\Navigator.cpp" />
+    <ClCompile Include="src\core\PasswordHasher.cpp" />
+    <ClCompile Include="src\core\Picture.cpp" />
+    <ClCompile Include="src\core\PostLookup.cpp" />
+    <ClCompile Include="src\core\QuietHours.cpp" />
+    <ClCompile Include="src\core\Record.cpp" />
+    <ClCompile Include="src\core\RecordFactory.cpp" />
+    <ClCompile Include="src\core\RecordSink.cpp" />
+    <ClCompile Include="src\core\RollNumber.cpp" />
+    <ClCompile Include="src\core\SearchText.cpp" />
+    <ClCompile Include="src\core\Serializable.cpp" />
+    <ClCompile Include="src\core\Session.cpp" />
+    <ClCompile Include="src\core\ShapedGlyph.cpp" />
+    <ClCompile Include="src\core\SpacePiece.cpp" />
+    <ClCompile Include="src\core\TagIndex.cpp" />
+    <ClCompile Include="src\core\TextLayout.cpp" />
+    <ClCompile Include="src\core\TextParser.cpp" />
+    <ClCompile Include="src\core\TextPiece.cpp" />
+    <ClCompile Include="src\core\TextToken.cpp" />
+    <ClCompile Include="src\core\TextureSource.cpp" />
+    <ClCompile Include="src\core\Theme.cpp" />
+    <ClCompile Include="src\core\Time.cpp" />
+    <ClCompile Include="src\core\Timer.cpp" />
+    <ClCompile Include="src\core\UrduFont.cpp" />
+    <ClCompile Include="src\core\UrduPiece.cpp" />
+    <ClCompile Include="src\core\ValidationException.cpp" />
+    <ClCompile Include="src\core\VideoDecoder.cpp" />
+    <ClCompile Include="src\core\WordPiece.cpp" />
+    <ClCompile Include="src\models\Account.cpp" />
+    <ClCompile Include="src\models\AdminAccount.cpp" />
+    <ClCompile Include="src\models\Badge.cpp" />
+    <ClCompile Include="src\models\BadgeStats.cpp" />
+    <ClCompile Include="src\models\BotAccount.cpp" />
+    <ClCompile Include="src\models\CarouselPost.cpp" />
+    <ClCompile Include="src\models\Chat.cpp" />
+    <ClCompile Include="src\models\Collection.cpp" />
+    <ClCompile Include="src\models\Comment.cpp" />
+    <ClCompile Include="src\models\CommentNotification.cpp" />
+    <ClCompile Include="src\models\DeliveredState.cpp" />
+    <ClCompile Include="src\models\DeliveryState.cpp" />
+    <ClCompile Include="src\models\EventPost.cpp" />
+    <ClCompile Include="src\models\FacultyAccount.cpp" />
+    <ClCompile Include="src\models\FirstPostBadge.cpp" />
+    <ClCompile Include="src\models\FollowLink.cpp" />
+    <ClCompile Include="src\models\FollowNotification.cpp" />
+    <ClCompile Include="src\models\FollowRequest.cpp" />
+    <ClCompile Include="src\models\FollowRequestNotification.cpp" />
+    <ClCompile Include="src\models\Group.cpp" />
+    <ClCompile Include="src\models\GroupRole.cpp" />
+    <ClCompile Include="src\models\Highlight.cpp" />
+    <ClCompile Include="src\models\LikeNotification.cpp" />
+    <ClCompile Include="src\models\Likeable.cpp" />
+    <ClCompile Include="src\models\LostFoundPost.cpp" />
+    <ClCompile Include="src\models\MemberRole.cpp" />
+    <ClCompile Include="src\models\Message.cpp" />
+    <ClCompile Include="src\models\ModeratorRole.cpp" />
+    <ClCompile Include="src\models\NoticeNotification.cpp" />
+    <ClCompile Include="src\models\NoticePost.cpp" />
+    <ClCompile Include="src\models\Notification.cpp" />
+    <ClCompile Include="src\models\OutsiderRole.cpp" />
+    <ClCompile Include="src\models\OwnerRole.cpp" />
+    <ClCompile Include="src\models\PhotoMessage.cpp" />
+    <ClCompile Include="src\models\PhotoPost.cpp" />
+    <ClCompile Include="src\models\PollPost.cpp" />
+    <ClCompile Include="src\models\PopularBadge.cpp" />
+    <ClCompile Include="src\models\Post.cpp" />
+    <ClCompile Include="src\models\PostDraft.cpp" />
+    <ClCompile Include="src\models\Report.cpp" />
+    <ClCompile Include="src\models\SeenState.cpp" />
+    <ClCompile Include="src\models\SentState.cpp" />
+    <ClCompile Include="src\models\ShareNotification.cpp" />
+    <ClCompile Include="src\models\SharedPostMessage.cpp" />
+    <ClCompile Include="src\models\SocialBadge.cpp" />
+    <ClCompile Include="src\models\SocietyAccount.cpp" />
+    <ClCompile Include="src\models\SocietyMembers.cpp" />
+    <ClCompile Include="src\models\Story.cpp" />
+    <ClCompile Include="src\models\StoryReplyMessage.cpp" />
+    <ClCompile Include="src\models\StoryReplyNotification.cpp" />
+    <ClCompile Include="src\models\StreakBadge.cpp" />
+    <ClCompile Include="src\models\StudentAccount.cpp" />
+    <ClCompile Include="src\models\StudyGroup.cpp" />
+    <ClCompile Include="src\models\TextMessage.cpp" />
+    <ClCompile Include="src\models\TextPost.cpp" />
+    <ClCompile Include="src\models\VideoPost.cpp" />
+    <ClCompile Include="src\services\AccountFactory.cpp" />
+    <ClCompile Include="src\services\ActivityLogger.cpp" />
+    <ClCompile Include="src\services\BadgeService.cpp" />
+    <ClCompile Include="src\services\BlurFilter.cpp" />
+    <ClCompile Include="src\services\BrightnessFilter.cpp" />
+    <ClCompile Include="src\services\ChatManager.cpp" />
+    <ClCompile Include="src\services\CommentFactory.cpp" />
+    <ClCompile Include="src\services\ContrastFilter.cpp" />
+    <ClCompile Include="src\services\Feed.cpp" />
+    <ClCompile Include="src\services\FeedOrder.cpp" />
+    <ClCompile Include="src\services\FileManager.cpp" />
+    <ClCompile Include="src\services\Filter.cpp" />
+    <ClCompile Include="src\services\FollowFactory.cpp" />
+    <ClCompile Include="src\services\FollowingOnly.cpp" />
+    <ClCompile Include="src\services\GrayscaleFilter.cpp" />
+    <ClCompile Include="src\services\GroupFactory.cpp" />
+    <ClCompile Include="src\services\GroupManager.cpp" />
+    <ClCompile Include="src\services\ImageEditor.cpp" />
+    <ClCompile Include="src\services\ImageStore.cpp" />
+    <ClCompile Include="src\services\MessageFactory.cpp" />
+    <ClCompile Include="src\services\MostLiked.cpp" />
+    <ClCompile Include="src\services\NewestFirst.cpp" />
+    <ClCompile Include="src\services\NotificationFactory.cpp" />
+    <ClCompile Include="src\services\NotificationManager.cpp" />
+    <ClCompile Include="src\services\PendingReply.cpp" />
+    <ClCompile Include="src\services\PostFactory.cpp" />
+    <ClCompile Include="src\services\PostManager.cpp" />
+    <ClCompile Include="src\services\Profile.cpp" />
+    <ClCompile Include="src\services\ReportManager.cpp" />
+    <ClCompile Include="src\services\SearchEngine.cpp" />
+    <ClCompile Include="src\services\SearchHistory.cpp" />
+    <ClCompile Include="src\services\StoryFactory.cpp" />
+    <ClCompile Include="src\services\StoryManager.cpp" />
+    <ClCompile Include="src\services\UndoManager.cpp" />
+    <ClCompile Include="src\services\UserManager.cpp" />
+    <ClCompile Include="src\services\VideoPlayer.cpp" />
+    <ClCompile Include="src\ui\screens\AppContext.cpp" />
+    <ClCompile Include="src\ui\screens\BackAction.cpp" />
+    <ClCompile Include="src\ui\screens\BlockAction.cpp" />
+    <ClCompile Include="src\ui\screens\CampusScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ChangePasswordScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ChatListScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ChatScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ClearNotificationsAction.cpp" />
+    <ClCompile Include="src\ui\screens\ConfirmDeletePostAction.cpp" />
+    <ClCompile Include="src\ui\screens\DailyDigest.cpp" />
+    <ClCompile Include="src\ui\screens\DeleteAccountAction.cpp" />
+    <ClCompile Include="src\ui\screens\DeleteCommentAction.cpp" />
+    <ClCompile Include="src\ui\screens\DeletePostAction.cpp" />
+    <ClCompile Include="src\ui\screens\EditCaptionAction.cpp" />
+    <ClCompile Include="src\ui\screens\EditCaptionScreen.cpp" />
+    <ClCompile Include="src\ui\screens\EditProfileScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ExploreScreen.cpp" />
+    <ClCompile Include="src\ui\screens\FullscreenAction.cpp" />
+    <ClCompile Include="src\ui\screens\HighlightScreen.cpp" />
+    <ClCompile Include="src\ui\screens\HomeScreen.cpp" />
+    <ClCompile Include="src\ui\screens\LayoutOverlayAction.cpp" />
+    <ClCompile Include="src\ui\screens\LogOutAction.cpp" />
+    <ClCompile Include="src\ui\screens\LoginScreen.cpp" />
+    <ClCompile Include="src\ui\screens\NewPostScreen.cpp" />
+    <ClCompile Include="src\ui\screens\NewStoryScreen.cpp" />
+    <ClCompile Include="src\ui\screens\NotificationScreen.cpp" />
+    <ClCompile Include="src\ui\screens\OpenPostAction.cpp" />
+    <ClCompile Include="src\ui\screens\OpenTabAction.cpp" />
+    <ClCompile Include="src\ui\screens\OpenWebLinkAction.cpp" />
+    <ClCompile Include="src\ui\screens\PeopleListScreen.cpp" />
+    <ClCompile Include="src\ui\screens\PostDetailScreen.cpp" />
+    <ClCompile Include="src\ui\screens\PostMenu.cpp" />
+    <ClCompile Include="src\ui\screens\ProfileScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ReactAction.cpp" />
+    <ClCompile Include="src\ui\screens\ReportPostAction.cpp" />
+    <ClCompile Include="src\ui\screens\ReportScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ReportsScreen.cpp" />
+    <ClCompile Include="src\ui\screens\RestoreBackupAction.cpp" />
+    <ClCompile Include="src\ui\screens\SaveToCollectionScreen.cpp" />
+    <ClCompile Include="src\ui\screens\Screen.cpp" />
+    <ClCompile Include="src\ui\screens\ScreenManager.cpp" />
+    <ClCompile Include="src\ui\screens\SettingsScreen.cpp" />
+    <ClCompile Include="src\ui\screens\ShareScreen.cpp" />
+    <ClCompile Include="src\ui\screens\Shortcut.cpp" />
+    <ClCompile Include="src\ui\screens\SignUpScreen.cpp" />
+    <ClCompile Include="src\ui\screens\SocietyScreen.cpp" />
+    <ClCompile Include="src\ui\screens\StoryScreen.cpp" />
+    <ClCompile Include="src\ui\screens\StudyGroupScreen.cpp" />
+    <ClCompile Include="src\ui\screens\StudyGroupsScreen.cpp" />
+    <ClCompile Include="src\ui\screens\SwitchAccountScreen.cpp" />
+    <ClCompile Include="src\ui\screens\TagScreen.cpp" />
+    <ClCompile Include="src\ui\screens\UnsendMessageAction.cpp" />
+    <ClCompile Include="src\ui\screens\UsageReminder.cpp" />
+    <ClCompile Include="src\ui\widgets\AppMark.cpp" />
+    <ClCompile Include="src\ui\widgets\Avatar.cpp" />
+    <ClCompile Include="src\ui\widgets\BottomBar.cpp" />
+    <ClCompile Include="src\ui\widgets\Button.cpp" />
+    <ClCompile Include="src\ui\widgets\ChatList.cpp" />
+    <ClCompile Include="src\ui\widgets\CommentList.cpp" />
+    <ClCompile Include="src\ui\widgets\ContextMenu.cpp" />
+    <ClCompile Include="src\ui\widgets\DoubleClick.cpp" />
+    <ClCompile Include="src\ui\widgets\FeedView.cpp" />
+    <ClCompile Include="src\ui\widgets\GroupList.cpp" />
+    <ClCompile Include="src\ui\widgets\IconButton.cpp" />
+    <ClCompile Include="src\ui\widgets\ImageGrid.cpp" />
+    <ClCompile Include="src\ui\widgets\Label.cpp" />
+    <ClCompile Include="src\ui\widgets\MessageList.cpp" />
+    <ClCompile Include="src\ui\widgets\Modal.cpp" />
+    <ClCompile Include="src\ui\widgets\NotificationList.cpp" />
+    <ClCompile Include="src\ui\widgets\PeopleList.cpp" />
+    <ClCompile Include="src\ui\widgets\PostActions.cpp" />
+    <ClCompile Include="src\ui\widgets\ScrollView.cpp" />
+    <ClCompile Include="src\ui\widgets\Slider.cpp" />
+    <ClCompile Include="src\ui\widgets\StoryRow.cpp" />
+    <ClCompile Include="src\ui\widgets\TextBox.cpp" />
+    <ClCompile Include="src\ui\widgets\Toast.cpp" />
+    <ClCompile Include="src\ui\widgets\Toggle.cpp" />
+    <ClCompile Include="src\ui\widgets\TopBar.cpp" />
+    <ClCompile Include="src\ui\widgets\UndoBar.cpp" />
+    <ClCompile Include="src\ui\widgets\Widget.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\emoji\emoji.txt" />
+    <None Include="resources\fonts\.gitkeep" />
+    <None Include="resources\fonts\NotoNastaliqUrdu-Regular.ttf" />
+    <None Include="resources\fonts\OFL.txt" />
+    <None Include="resources\icons\.gitkeep" />
+    <None Include="resources\images\art\.gitkeep" />
+    <None Include="resources\images\avatars\.gitkeep" />
+    <None Include="resources\images\posts\.gitkeep" />
+    <None Include="resources\videos\art\campus_sunset.mpg" />
+    <None Include="resources\videos\art\sports_day.mpg" />
+    <None Include="resources\videos\posts\.gitkeep" />
+    <None Include="src\icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\application.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\emoji\twemoji_32.png" />
+    <Image Include="resources\images\art\cafe.png" />
+    <Image Include="resources\images\art\campus_sunset.png" />
+    <Image Include="resources\images\art\library.png" />
+    <Image Include="resources\images\art\notice_board.png" />
+    <Image Include="resources\images\art\robotics.png" />
+    <Image Include="resources\images\art\sports_day.png" />
+    <Image Include="resources\images\posts\post_1795893383_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="raylib.vcxproj">
+      <Project>{8898EA18-743A-15EF-5DF5-284349369C3F}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
